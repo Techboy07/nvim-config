@@ -1,4 +1,6 @@
-fix: tune Kanata mouse scrolling behavior
+feat: improve file discovery and editor configuration
 
-* Add configurable mouse scroll timing and directional distances
-* Apply separate settings to vertical and horizontal wheel aliases
+* Allow Biome schema access in Coc settings
+* Include hidden files in Telescope file search
+* Normalize Lua keymap indentation
+* Document an optional WezTerm terminal setting
